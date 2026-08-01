@@ -1,9 +1,11 @@
 students = []
 
-print("1. Add Student")
-print("2. View Students")
-print("3. Search Student")
-print("4. Exit")
+while True:
+    print("\n===== Student Management System =====")
+    print("1. Add Student")
+    print("2. View Students")
+    print("3. Search Student")
+    print("4. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -21,13 +23,16 @@ print("4. Exit")
                 print(student)
 
     elif choice == "3":
-    name = input("Enter student name to search: ")
+        name = input("Enter student name to search: ")
 
-    if name in students:
-        print("Student found!")
+        if name in students:
+            print("Student found!")
+        else:
+            print("Student not found.")
+
+    elif choice == "4":
+        print("Thank you!")
+        break
+
     else:
-        print("Student not found.")
-
-elif choice == "4":
-    print("Thank you!")
-    break
+        print("Invalid choice!")
